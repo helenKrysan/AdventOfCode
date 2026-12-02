@@ -1,4 +1,4 @@
-﻿using AdventOfCode2025.Utils;
+﻿using AdventOfCodeUtils.Utils;
 using System.Data;
 using System.Diagnostics;
 

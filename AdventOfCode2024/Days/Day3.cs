@@ -1,4 +1,4 @@
-﻿using AdventOfCode2024.Utils;
+﻿using AdventOfCodeUtils.Utils;
 using System.Text.RegularExpressions;
 
 namespace AdventOfCode2024.Days

@@ -1,4 +1,4 @@
-﻿using AdventOfCode2024.Utils;
+﻿using AdventOfCodeUtils.Utils;
 
 namespace AdventOfCode2024.Days
 {

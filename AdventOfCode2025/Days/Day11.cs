@@ -1,4 +1,4 @@
-﻿using AdventOfCode2025.Utils;
+﻿using AdventOfCodeUtils.Utils;
 namespace AdventOfCode2025.Days
 {
     internal class Day11 : IDay<long>

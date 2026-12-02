@@ -1,5 +1,5 @@
 ﻿
-using AdventOfCode2024.Utils;
+using AdventOfCodeUtils.Utils;
 using System.Xml.Linq;
 
 namespace AdventOfCode2024.Days
