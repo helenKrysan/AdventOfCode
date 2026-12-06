@@ -2,7 +2,7 @@
 
 using AdventOfCode2026.Days;
 
-var day = new Day4();
+var day = new Day5();
 var resultPart1 = await day.SolvePart1Async();
 Console.WriteLine(resultPart1);
 
